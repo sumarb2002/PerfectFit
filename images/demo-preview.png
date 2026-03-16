@@ -1,0 +1,27 @@
+<svg width="800" height="400" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="url(#gradient2)"/>
+  <rect x="50" y="50" width="700" height="300" rx="20" fill="white" fill-opacity="0.95"/>
+  <rect x="100" y="100" width="250" height="200" rx="10" fill="#f3f4f6"/>
+  <circle cx="225" cy="200" r="40" fill="#2563eb" fill-opacity="0.3"/>
+  <path d="M195 200 C195 200 215 220 225 220 C235 220 255 200 255 200" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="225" y="280" text-anchor="middle" fill="#666" font-family="Arial" font-size="12">Your Avatar</text>
+  
+  <rect x="450" y="100" width="250" height="200" rx="10" fill="#f3f4f6"/>
+  <circle cx="575" cy="200" r="40" fill="#10b981" fill-opacity="0.3"/>
+  <path d="M545 200 C545 200 565 220 575 220 C585 220 605 200 605 200" stroke="#10b981" stroke-width="2" fill="none"/>
+  <rect x="545" y="180" width="60" height="40" rx="5" fill="#fbbf24"/>
+  <text x="575" y="280" text-anchor="middle" fill="#666" font-family="Arial" font-size="12">With Outfit</text>
+  
+  <path d="M360 200 L440 200" stroke="#2563eb" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="400" y="180" text-anchor="middle" fill="#2563eb" font-family="Arial" font-size="14" font-weight="bold">AR Magic</text>
+  
+  <defs>
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:0.05"/>
+      <stop offset="100%" style="stop-color:#10b981;stop-opacity:0.05"/>
+    </linearGradient>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/>
+    </marker>
+  </defs>
+</svg>

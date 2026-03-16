@@ -1,0 +1,57 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark Background -->
+  <rect width="400" height="300" fill="#0f172a"/>
+  
+  <!-- Avatar with Outfit -->
+  <circle cx="200" cy="120" r="30" fill="url(#avatarGradient)"/>
+  <path d="M170 160 Q200 145 230 160 L230 200 Q200 210 170 200 Z" fill="url(#dressGradient)"/>
+  
+  <!-- Multiple Outfits Floating -->
+  <g opacity="0.6">
+    <circle cx="130" cy="100" r="20" fill="#FF69B4" opacity="0.3"/>
+    <path d="M115 125 Q130 115 145 125 L145 145 Q130 150 115 145 Z" fill="#00CED1" opacity="0.3"/>
+  </g>
+  
+  <g opacity="0.6">
+    <circle cx="270" cy="100" r="20" fill="#9370DB" opacity="0.3"/>
+    <path d="M255 125 Q270 115 285 125 L285 145 Q270 150 255 145 Z" fill="#FF69B4" opacity="0.3"/>
+  </g>
+  
+  <!-- AR Glasses Overlay -->
+  <rect x="170" y="105" width="60" height="25" rx="5" fill="none" stroke="#00CED1" stroke-width="2" opacity="0.7"/>
+  <circle cx="180" cy="115" r="8" fill="none" stroke="#00CED1" stroke-width="1.5" opacity="0.7"/>
+  <circle cx="220" cy="115" r="8" fill="none" stroke="#00CED1" stroke-width="1.5" opacity="0.7"/>
+  
+  <!-- Checkmark -->
+  <path d="M210 140 L215 145 L225 135" stroke="#00CED1" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Selection Arrows -->
+  <path d="M100 120 L110 115 L110 125 Z" fill="#FF69B4" opacity="0.6"/>
+  <path d="M300 120 L290 115 L290 125 Z" fill="#FF69B4" opacity="0.6"/>
+  
+  <!-- Stars -->
+  <circle cx="120" cy="80" r="1.5" fill="#FF69B4"/>
+  <circle cx="280" cy="80" r="1.5" fill="#00CED1"/>
+  <circle cx="160" cy="220" r="1" fill="#FF69B4"/>
+  <circle cx="240" cy="220" r="1" fill="#00CED1"/>
+  
+  <!-- Text -->
+  <text x="200" y="250" text-anchor="middle" fill="url(#textGradient)" font-family="Arial" font-size="14" font-weight="bold">Try Outfits</text>
+  <text x="200" y="270" text-anchor="middle" fill="#666" font-family="Arial" font-size="10">Step 3: Virtual Fitting</text>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="avatarGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF69B4"/>
+      <stop offset="100%" style="stop-color:#9370DB"/>
+    </linearGradient>
+    <linearGradient id="dressGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF69B4"/>
+      <stop offset="100%" style="stop-color:#9370DB"/>
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF69B4"/>
+      <stop offset="100%" style="stop-color:#00CED1"/>
+    </linearGradient>
+  </defs>
+</svg>

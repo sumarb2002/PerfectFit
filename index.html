@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfect Fit - Virtual Fitting Technology</title>
+    <meta name="description" content="Try clothes virtually before you buy with AI-powered virtual fitting technology">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-inter">
+    <!-- Navigation -->
+    <!-- <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <img src="images/perfect_fit_logo.jpeg" alt="Perfect Fit Logo" width="60px" height="60px">
+                </div>
+                
+                <div class="hidden md:flex space-x-10">
+                    <a href="#home" class="nav-link text-gray-600 hover:text-blue-600 transition">Home</a>
+                    <a href="#about" class="nav-link text-gray-600 hover:text-blue-600 transition">About</a>
+                    <a href="#how-it-works" class="nav-link text-gray-600 hover:text-blue-600 transition">How It Works</a>
+                    <a href="#features" class="nav-link text-gray-600 hover:text-blue-600 transition">Features</a>
+                    <a href="#demo" class="nav-link text-gray-600 hover:text-blue-600 transition">Demo</a>
+                    <a href="#benefits" class="nav-link text-gray-600 hover:text-blue-600 transition">Benefits</a>
+                    <a href="#contact" class="nav-link text-gray-600 hover:text-blue-600 transition">Contact</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-gray-600">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#home" class="block py-2 text-gray-600 hover:text-blue-600">Home</a>
+                <a href="#about" class="block py-2 text-gray-600 hover:text-blue-600">About</a>
+                <a href="#how-it-works" class="block py-2 text-gray-600 hover:text-blue-600">How It Works</a>
+                <a href="#features" class="block py-2 text-gray-600 hover:text-blue-600">Features</a>
+                <a href="#demo" class="block py-2 text-gray-600 hover:text-blue-600">Demo</a>
+                <a href="#benefits" class="block py-2 text-gray-600 hover:text-blue-600">Benefits</a>
+                <a href="#contact" class="block py-2 text-gray-600 hover:text-blue-600">Contact</a>
+            </div>
+        </div>
+    </nav> -->
+
+
+    <nav class="fixed top-0 w-full backdrop-blur-md shadow-lg z-50 navbar-custom">
+    <div class="container mx-auto px-6">
+        <div class="flex justify-between items-center h-20">
+
+            <!-- Logo -->
+            <div class="flex items-center space-x-3">
+                <img src="images/perfect_fit_logo.jpeg" alt="Perfect Fit Logo" class="logo-img">
+                <span class="logo-text">Perfect Fit</span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8 nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#demo" class="nav-link">Demo</a>
+                <a href="#benefits" class="nav-link">Benefits</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <!-- Mobile Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-gray-300 text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+
+        </div>
+    </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="pt-16 min-h-screen flex items-center relative overflow-hidden background_img1">
+        <!-- Overlay for better text readability -->
+        <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-black/70"></div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">
+                        Try Clothes <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-cyan-400">Virtually</span> Before You Buy
+                    </h1>
+                    <p class="text-lg text-gray-200 mb-8">
+                        Experience the future of online shopping with our AI-powered virtual fitting technology. 
+                        See how clothes will look and fit on your body before making a purchase.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <button class="btn-primary">
+                            Try It Now
+                        </button>
+                        <button class="btn-secondary">
+                            Watch Demo
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <!-- <img src="images/hero-demo-new.png" alt="Virtual Try-On Demo" class="rounded-lg shadow-2xl"> -->
+                    <div class="absolute -bottom-4 -right-4 bg-gray-900/90 backdrop-blur-sm p-4 rounded-lg shadow-lg border border-gray-700">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <span class="font-semibold text-white">4.9/5</span>
+                            <span class="text-gray-300">User Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 pt-100 background_img3">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">About Perfect Fit</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    We're revolutionizing online shopping by eliminating the uncertainty of buying clothes without trying them on.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6 rounded-lg hover:shadow-lg transition">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-brain text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">AI-Powered</h3>
+                    <p class="text-gray-600">Advanced artificial intelligence analyzes your body measurements for perfect sizing recommendations.</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-lg hover:shadow-lg transition">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-camera text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Body Scanning</h3>
+                    <p class="text-gray-600">Quick and accurate body measurement scanning using your smartphone camera.</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-lg hover:shadow-lg transition">
+                    <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-vr-cardboard text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">AR Technology</h3>
+                    <p class="text-gray-600">Augmented reality brings clothes to life on your digital avatar for realistic visualization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-20 background_img2">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">How It Works</h2>
+                <p class="text-lg text-gray-600">Get started in three simple steps</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="relative">
+                    <div class="bg-white/10 backdrop-blur-md p-8 rounded-lg shadow-lg hover:shadow-xl transition border border-white/20">
+                        <div class="bg-blue-600 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mb-6">
+                            1
+                        </div>
+                        <img src="images/step1-scan-custom.svg" alt="Body Scanning" class="w-full h-48 object-cover rounded-lg mb-6">
+                        <h3 class="text-xl font-semibold mb-3">Scan Your Body</h3>
+                        <p class="text-gray-600">Use your phone camera to capture your body measurements in seconds.</p>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-white/10 backdrop-blur-md p-8 rounded-lg shadow-lg hover:shadow-xl transition border border-white/20">
+                        <div class="bg-blue-600 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mb-6">
+                            2
+                        </div>
+                        <img src="images/step2-avatar-custom.svg" alt="Create Avatar" class="w-full h-48 object-cover rounded-lg mb-6">
+                        <h3 class="text-xl font-semibold mb-3">Create Avatar</h3>
+                        <p class="text-gray-600">Our AI creates a personalized 3D avatar based on your measurements.</p>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-white/10 backdrop-blur-md p-8 rounded-lg shadow-lg hover:shadow-xl transition border border-white/20">
+                        <div class="bg-blue-600 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mb-6">
+                            3
+                        </div>
+                        <img src="images/step3-try-custom.svg" alt="Try Clothes" class="w-full h-48 object-cover rounded-lg mb-6">
+                        <h3 class="text-xl font-semibold mb-3">Try Clothes</h3>
+                        <p class="text-gray-600">See how different outfits look on your avatar before buying.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 background_img3">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 bg-white/10 backdrop-blur-sm rounded-lg p-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Features</h2>
+                <p class="text-lg text-gray-300">Cutting-edge technology for the perfect fit</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="feature-card bg-white/10 backdrop-blur-md p-6 rounded-lg hover:shadow-lg transition border border-white/20">
+                    <i class="fas fa-ruler text-blue-600 text-3xl mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-3">AI Measurement</h3>
+                    <p class="text-gray-600">Precise body measurements using computer vision and machine learning.</p>
+                </div>
+                
+                <div class="feature-card bg-white/10 backdrop-blur-md p-6 rounded-lg hover:shadow-lg transition border border-white/20">
+                    <i class="fas fa-tshirt text-green-600 text-3xl mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-3">AR Try-On</h3>
+                    <p class="text-gray-600">Real-time augmented reality visualization of clothes on your body.</p>
+                </div>
+                
+                <div class="feature-card bg-white/10 backdrop-blur-md p-6 rounded-lg hover:shadow-lg transition border border-white/20">
+                    <i class="fas fa-chart-line text-purple-600 text-3xl mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-3">Size Recommendations</h3>
+                    <p class="text-gray-600">Smart size suggestions based on your measurements and brand data.</p>
+                </div>
+                
+                <div class="feature-card bg-white/10 backdrop-blur-md p-6 rounded-lg hover:shadow-lg transition border border-white/20">
+                    <i class="fas fa-mobile-alt text-indigo-600 text-3xl mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-3">Mobile First</h3>
+                    <p class="text-gray-600">Optimized experience for smartphones and tablets.</p>
+                </div>
+                
+                <div class="feature-card bg-white/10 backdrop-blur-md p-6 rounded-lg hover:shadow-lg transition border border-white/20">
+                    <i class="fas fa-shield-alt text-red-600 text-3xl mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-3">Privacy First</h3>
+                    <p class="text-gray-600">Your data is secure and never shared without permission.</p>
+                </div>
+                
+                <div class="feature-card bg-white/10 backdrop-blur-md p-6 rounded-lg hover:shadow-lg transition border border-white/20">
+                    <i class="fas fa-sync text-orange-600 text-3xl mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-3">Real-time Updates</h3>
+                    <p class="text-gray-600">Instant feedback and adjustments as you try different items.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="py-20 background_img2">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">See It In Action</h2>
+                <p class="text-lg text-gray-600">Experience the magic of virtual try-on</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white/10 backdrop-blur-md rounded-lg shadow-xl overflow-hidden border border-white/20">
+                    <div class="bg-white/10 backdrop-blur-md p-4 text-white border-b border-white/20">
+                        <h3 class="text-xl font-semibold">Interactive Demo</h3>
+                    </div>
+                    <div class="p-8">
+                        <img src="images/demo-preview-new.png?v=2" alt="Demo Preview" class="w-full rounded-lg mb-6">
+                        <div class="grid md:grid-cols-3 gap-4 text-center">
+                            <button class="demo-btn bg-white/10 backdrop-blur-md text-blue-300 p-4 rounded-lg hover:bg-white/20 transition border border-white/20">
+                                <i class="fas fa-user text-2xl mb-2"></i>
+                                <p>Upload Photo</p>
+                            </button>
+                            <button class="demo-btn bg-white/10 backdrop-blur-md text-green-300 p-4 rounded-lg hover:bg-white/20 transition border border-white/20">
+                                <i class="fas fa-magic text-2xl mb-2"></i>
+                                <p>Generate Avatar</p>
+                            </button>
+                            <button class="demo-btn bg-white/10 backdrop-blur-md text-green-300 p-4 rounded-lg hover:bg-white/20 transition border border-white/20">
+                                <i class="fas fa-eye text-2xl mb-2"></i>
+                                <p>Try Outfits</p>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-20 background_img3">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Benefits for Customers</h2>
+                <p class="text-lg text-gray-600">Why choose Perfect Fit for your online shopping</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="flex items-start space-x-4">
+                    <div class="bg-green-100 p-3 rounded-lg flex-shrink-0">
+                        <i class="fas fa-check-circle text-green-600 text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Reduce Returns</h3>
+                        <p class="text-gray-600">Know exactly how clothes will fit before purchasing, dramatically reducing return rates.</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-4">
+                    <div class="bg-blue-100 p-3 rounded-lg flex-shrink-0">
+                        <i class="fas fa-clock text-blue-600 text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Save Time</h3>
+                        <p class="text-gray-600">No more guessing sizes or dealing with complicated return processes.</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-4">
+                    <div class="bg-purple-100 p-3 rounded-lg flex-shrink-0">
+                        <i class="fas fa-smile text-purple-600 text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Boost Confidence</h3>
+                        <p class="text-gray-600">Shop with confidence knowing exactly how each item will look on you.</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-4">
+                    <div class="bg-orange-100 p-3 rounded-lg flex-shrink-0">
+                        <i class="fas fa-dollar-sign text-orange-600 text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Save Money</h3>
+                        <p class="text-gray-600">Avoid costly return shipping fees and make smarter purchasing decisions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 background_img2">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <p class="text-lg text-gray-600">Ready to transform your online shopping experience?</p>
+            </div>
+            
+            <!-- <div class="max-w-2xl mx-auto">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <form id="contact-form">
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-gray-300 font-medium mb-2">Name</label>
+                                <input type="text" class="form-input" placeholder="Your name">
+                            </div>
+                            <div>
+                                <label class="block text-gray-300 font-medium mb-2">Email</label>
+                                <input type="email" class="form-input" placeholder="your@email.com">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-gray-300 font-medium mb-2">Message</label>
+                            <textarea class="form-input form-textarea" rows="4" placeholder="Tell us how we can help..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="flex justify-center space-x-6 mt-8">
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition">
+                        <i class="fab fa-facebook text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition">
+                        <i class="fab fa-twitter text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition">
+                        <i class="fab fa-instagram text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition">
+                        <i class="fab fa-linkedin text-2xl"></i>
+                    </a>
+                </div>
+            </div> -->
+       
+       <div class="max-w-2xl mx-auto">
+            <!-- Transparent Contact Form -->
+            <div class="bg-white/10 backdrop-blur-md rounded-lg shadow-lg p-8 border border-white/20">
+
+                <form id="contact-form">
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+
+                        <div>
+                            <label class="block text-white font-medium mb-2">Name</label>
+                            <input type="text"
+                            class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-2 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                            placeholder="Your name">
+                        </div>
+
+                        <div>
+                            <label class="block text-white font-medium mb-2">Email</label>
+                            <input type="email"
+                            class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-2 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                            placeholder="your@email.com">
+                        </div>
+
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-white font-medium mb-2">Message</label>
+                        <textarea rows="4"
+                        class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-2 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        placeholder="Tell us how we can help..."></textarea>
+                    </div>
+
+                    <button type="submit"
+                    class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+            <!-- Social Icons -->
+            <div class="flex justify-center space-x-6 mt-8">
+
+                <a href="#" class="text-gray-300 hover:text-blue-400 transition">
+                    <i class="fab fa-facebook text-2xl"></i>
+                </a>
+
+                <a href="#" class="text-gray-300 hover:text-blue-400 transition">
+                    <i class="fab fa-twitter text-2xl"></i>
+                </a>
+
+                <a href="#" class="text-gray-300 hover:text-blue-400 transition">
+                    <i class="fab fa-instagram text-2xl"></i>
+                </a>
+
+                <a href="#" class="text-gray-300 hover:text-blue-400 transition">
+                    <i class="fab fa-linkedin text-2xl"></i>
+                </a>
+
+            </div>
+            ```
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white/5 backdrop-blur-md border-t border-white/10 mt-20">
+        <div class="container mx-auto px-6 py-14">
+
+            <div class="grid md:grid-cols-4 gap-10">
+
+                <!-- Logo + About -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <!-- <img src="images/logo.png?v=2" alt="Perfect Fit Logo" class="h-10"> -->
+                        <span class="text-white font-semibold text-lg">Perfect Fit</span>
+                    </div>
+
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Revolutionizing online shopping with AI-powered virtual fitting technology.
+                        Try clothes virtually before buying and find your perfect size instantly.
+                    </p>
+
+                    <!-- Social Icons -->
+                    <div class="flex space-x-4 mt-6">
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition text-xl">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition text-xl">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition text-xl">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="#" class="text-gray-400 hover:text-blue-300 transition text-xl">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+
+
+                <!-- Product -->
+                <div>
+                    <h4 class="text-white font-semibold mb-5 text-lg">Product</h4>
+
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Features</a></li>
+                        <li><a href="#" class="hover:text-white transition">Demo</a></li>
+                        <li><a href="#" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white transition">API</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- Company -->
+                <div>
+                    <h4 class="text-white font-semibold mb-5 text-lg">Company</h4>
+
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">About</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- Legal -->
+                <div>
+                    <h4 class="text-white font-semibold mb-5 text-lg">Legal</h4>
+
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition">Cookie Policy</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+
+            <!-- Bottom Section -->
+            <div class="border-t border-white/10 mt-12 pt-6 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
+
+                <p>© 2024 Perfect Fit. All rights reserved.</p>
+
+                <p class="mt-3 md:mt-0">
+                    Built with ❤️
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

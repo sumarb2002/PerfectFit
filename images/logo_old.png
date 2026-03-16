@@ -1,0 +1,36 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="120" height="120" rx="12" fill="#000000"/>
+  
+  <!-- Stars -->
+  <circle cx="35" cy="25" r="2" fill="#FF69B4"/>
+  <circle cx="45" cy="20" r="1.5" fill="#00CED1"/>
+  <circle cx="75" cy="25" r="2" fill="#FF69B4"/>
+  <circle cx="85" cy="20" r="1.5" fill="#00CED1"/>
+  
+  <!-- Smartphone Frame -->
+  <rect x="30" y="35" width="60" height="45" rx="4" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+  <rect x="32" y="37" width="56" height="41" rx="2" fill="#0a0a0a"/>
+  
+  <!-- Dress Gradient -->
+  <path d="M45 50 Q50 45 55 50 L55 70 Q50 72 45 70 Z" fill="url(#dressGradient)"/>
+  
+  <!-- Checkmark -->
+  <path d="M52 58 L55 61 L60 56" stroke="#00CED1" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Text -->
+  <text x="60" y="95" text-anchor="middle" fill="url(#textGradient)" font-family="Arial" font-size="14" font-weight="bold">Perfect Fit</text>
+  <text x="60" y="108" text-anchor="middle" fill="#666" font-family="Arial" font-size="8">SEE YOUR STYLE</text>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="dressGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF69B4"/>
+      <stop offset="100%" style="stop-color:#9370DB"/>
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF69B4"/>
+      <stop offset="100%" style="stop-color:#00CED1"/>
+    </linearGradient>
+  </defs>
+</svg>
